@@ -1,0 +1,9 @@
+# IDE settings
+.vscode/
+.claude/
+
+# Data files
+data/
+
+# Local scripts
+download_data.py
